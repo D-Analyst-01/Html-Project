@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carpet Cleaning - CleanPro</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { primary: "#0a4f45", secondary: "#ff6b35" },
+            borderRadius: {
+              none: "0px",
+              sm: "4px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              xl: "20px",
+              "2xl": "24px",
+              "3xl": "32px",
+              full: "9999px",
+              button: "8px",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
+    <style>
+      body { font-family: 'Poppins', sans-serif; }
+      input:focus, textarea:focus { outline: none; }
+    </style>
+  </head>
+  <body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+      <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+        <div class="flex items-center">
+          <a href="index.html" class="flex items-baseline">
+            <span class="text-primary text-3xl font-['Pacifico']">CleanPro</span>
+            <span class="text-primary/80 text-lg ml-2 font-light">by Ubah</span>
+          </a>
+          <nav class="hidden md:flex ml-10">
+            <a href="index.html" class="mx-3 text-gray-700 hover:text-primary font-medium">Home</a>
+            <a href="services.html" class="mx-3 text-gray-700 hover:text-primary font-medium">Services</a>
+            <a href="aboutus.html" class="mx-3 text-gray-700 hover:text-primary font-medium">About Us</a>
+            <a href="contact.html" class="mx-3 text-gray-700 hover:text-primary font-medium">Contact</a>
+          </nav>
+        </div>
+        <div>
+          <a href="contact.html" class="bg-secondary text-white px-6 py-2 rounded-button font-medium hover:bg-opacity-90 transition whitespace-nowrap">Book Now</a>
+          <button class="md:hidden ml-4 text-gray-700">
+            <div class="w-8 h-8 flex items-center justify-center">
+              <i class="ri-menu-line ri-lg"></i>
+            </div>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- Service Detail -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4 max-w-3xl">
+        <div class="mb-8">
+          <img src="https://readdy.ai/api/search-image?query=Professional%20carpet%20cleaner%20in%20dark%20green%20branded%20uniform%20with%20company%20logo%2C%20operating%20industrial%20carpet%20cleaning%20machine%20in%20luxury%20living%20room%2C%20wearing%20proper%20protective%20gear%2C%20steam%20cleaning%20in%20progress%2C%20commercial%20photography%20style&width=800&height=400&seq=12356&orientation=landscape" alt="Carpet Cleaning" class="rounded-lg shadow-md w-full object-cover object-top" />
+        </div>
+        <h1 class="text-3xl font-bold mb-4 text-gray-800">Carpet Cleaning</h1>
+        <p class="text-gray-700 mb-6 text-lg">Our Carpet Cleaning service revitalizes your carpets, removing deep-seated dirt, stains, and allergens. We use advanced steam cleaning and eco-friendly solutions to restore your carpets’ appearance and freshness, creating a healthier indoor environment for your family or staff.</p>
+        <h2 class="text-xl font-semibold mb-3 text-primary">How We Deliver Our Service</h2>
+        <ol class="list-decimal list-inside text-gray-700 mb-8 space-y-2">
+          <li><strong>Assessment & Quotation:</strong> We inspect your carpets and provide a clear, upfront quote based on size and condition.</li>
+          <li><strong>Pre-Treatment:</strong> Stains and high-traffic areas are pre-treated with specialized solutions for maximum effectiveness.</li>
+          <li><strong>Deep Cleaning:</strong> We use industrial-grade steam cleaners to extract dirt, dust, and allergens from deep within the fibers.</li>
+          <li><strong>Spot Treatment:</strong> Persistent stains are treated with targeted techniques for optimal removal.</li>
+          <li><strong>Drying & Grooming:</strong> Carpets are dried and groomed to restore their texture and appearance.</li>
+          <li><strong>Final Inspection:</strong> We review the results with you to ensure your complete satisfaction.</li>
+        </ol>
+        <a href="contact.html" class="inline-block bg-secondary text-white px-8 py-3 rounded-button font-medium hover:bg-opacity-90 transition text-lg">Book Now</a>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-16 pb-8">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+          <div>
+            <a href="index.html" class="flex items-baseline mb-4">
+              <span class="text-white text-3xl font-['Pacifico']">CleanPro</span>
+              <span class="text-white/80 text-lg ml-2 font-light">by Ubah</span>
+            </a>
+            <p class="text-white/80 mb-6">Professional cleaning services for homes and businesses. Quality, reliability, and customer satisfaction guaranteed.</p>
+            <div class="flex space-x-4">
+              <a href="#" class="text-white hover:text-white/80"><div class="w-10 h-10 flex items-center justify-center bg-white/20 rounded-full"><i class="ri-facebook-fill"></i></div></a>
+              <a href="#" class="text-white hover:text-white/80"><div class="w-10 h-10 flex items-center justify-center bg-white/20 rounded-full"><i class="ri-twitter-fill"></i></div></a>
+              <a href="#" class="text-white hover:text-white/80"><div class="w-10 h-10 flex items-center justify-center bg-white/20 rounded-full"><i class="ri-instagram-fill"></i></div></a>
+              <a href="#" class="text-white hover:text-white/80"><div class="w-10 h-10 flex items-center justify-center bg-white/20 rounded-full"><i class="ri-linkedin-fill"></i></div></a>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Services</h3>
+            <ul class="space-y-2">
+              <li><a href="services.html" class="text-white/80 hover:text-white">Residential Cleaning</a></li>
+              <li><a href="services.html" class="text-white/80 hover:text-white">Commercial Cleaning</a></li>
+              <li><a href="services.html" class="text-white/80 hover:text-white">Deep Cleaning</a></li>
+              <li><a href="services.html" class="text-white/80 hover:text-white">Move In/Out Cleaning</a></li>
+              <li><a href="services.html" class="text-white/80 hover:text-white">Window Cleaning</a></li>
+              <li><a href="services.html" class="text-white/80 hover:text-white">Carpet Cleaning</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Company</h3>
+            <ul class="space-y-2">
+              <li><a href="aboutus.html" class="text-white/80 hover:text-white">About Us</a></li>
+              <li><a href="#" class="text-white/80 hover:text-white">Our Team</a></li>
+              <li><a href="#" class="text-white/80 hover:text-white">Careers</a></li>
+              <li><a href="#" class="text-white/80 hover:text-white">Testimonials</a></li>
+              <li><a href="#" class="text-white/80 hover:text-white">Blog</a></li>
+              <li><a href="#" class="text-white/80 hover:text-white">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Contact Us</h3>
+            <ul class="space-y-4">
+              <li class="flex items-start"><div class="w-5 h-5 flex items-center justify-center text-white/80 mt-0.5"><i class="ri-map-pin-line"></i></div><span class="ml-2 text-white/80">123 Cleaning Street, Suite 100<br />New York, NY 10001</span></li>
+              <li class="flex items-center"><div class="w-5 h-5 flex items-center justify-center text-white/80"><i class="ri-phone-line"></i></div><span class="ml-2 text-white/80">(123) 456-7890</span></li>
+              <li class="flex items-center"><div class="w-5 h-5 flex items-center justify-center text-white/80"><i class="ri-mail-line"></i></div><span class="ml-2 text-white/80">info@cleanpro.com</span></li>
+            </ul>
+            <div class="mt-6">
+              <h4 class="font-medium mb-2">Subscribe to our newsletter</h4>
+              <div class="flex">
+                <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-button text-gray-800 border-none flex-1 focus:outline-none" />
+                <button class="bg-secondary text-white px-4 py-2 rounded-r-button hover:bg-opacity-90 transition whitespace-nowrap">Subscribe</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pt-8 border-t border-white/20 flex flex-col md:flex-row justify-between items-center">
+          <p class="text-white/60 text-sm mb-4 md:mb-0">© 2025 CleanPro. All rights reserved.</p>
+          <div class="flex space-x-6">
+            <a href="#" class="text-white/60 hover:text-white text-sm">Privacy Policy</a>
+            <a href="#" class="text-white/60 hover:text-white text-sm">Terms of Service</a>
+            <a href="#" class="text-white/60 hover:text-white text-sm">Sitemap</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // Mobile menu toggle functionality could be added here
+      });
+    </script>
+  </body>
+</html> 
